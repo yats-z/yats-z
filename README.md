@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Yats — Bidang Data & Python" width="100%" />
+  <img src="./assets/header.svg" alt="Hidayat Firmansyah (Yats) — Asisten HPC Gunadarma" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/bento.svg" alt="Fokus dan Alat Utama Yats" width="100%" />
+  <img src="./assets/bento.svg" alt="Peran, Pendidikan, dan Sertifikasi" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Tech Stack Yats" width="100%" />
+  <img src="./assets/stack.svg" alt="Tech Stack Hidayat Firmansyah" width="100%" />
 </p>
 
 ---
 
 ### Tentang
 
-Halo, saya **Yats**. Fokus utama saya di **bidang data** dengan **Python** sebagai alat sehari-hari, dan juga terbiasa menggunakan berbagai bahasa pemrograman, framework web, database, hingga Figma untuk kebutuhan desain.
+Halo, saya **Hidayat Firmansyah** (**Yats**), mahasiswa S1 Informatika **Universitas Gunadarma** dan **Asisten HPC (DGX) Gunadarma**. Fokus utama saya ada di bidang **Data Science**, **Artificial Intelligence**, dan **Komputasi Big Data** dengan **Python** sebagai bahasa utama, serta pengalaman pengembangan web, database, dan desain.
 
 <!--
 ### Proyek
@@ -24,4 +24,4 @@ Halo, saya **Yats**. Fokus utama saya di **bidang data** dengan **Python** sebag
 
 ---
 
-<sub>`Data` · `Python` · [github.com/yats-z](https://github.com/yats-z)</sub>
+<sub>`HPC / DGX` · `Data Science & AI` · `Python` · [Email](mailto:hidayatfirmansyh@gmail.com) · [github.com/yats-z](https://github.com/yats-z)</sub>
