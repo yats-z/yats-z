@@ -25,20 +25,20 @@
   <rect x="242" y="59" width="102" height="24" rx="6" class="pill-bg" />
   <text x="293" y="75" class="pill-txt">Google Colab</text>
 
-  <rect x="352" y="59" width="58" height="24" rx="6" class="pill-bg" />
-  <text x="381" y="75" class="pill-txt">NumPy</text>
+  <rect x="352" y="59" width="68" height="24" rx="6" class="pill-bg" />
+  <text x="386" y="75" class="pill-txt">Jupyter</text>
 
-  <rect x="418" y="59" width="64" height="24" rx="6" class="pill-bg" />
-  <text x="450" y="75" class="pill-txt">Pandas</text>
+  <rect x="428" y="59" width="58" height="24" rx="6" class="pill-bg" />
+  <text x="457" y="75" class="pill-txt">NumPy</text>
 
-  <rect x="490" y="59" width="88" height="24" rx="6" class="pill-gold-bg" />
-  <text x="534" y="75" class="pill-gold-txt">TensorFlow</text>
+  <rect x="494" y="59" width="64" height="24" rx="6" class="pill-bg" />
+  <text x="526" y="75" class="pill-txt">Pandas</text>
 
-  <rect x="586" y="59" width="102" height="24" rx="6" class="pill-bg" />
-  <text x="637" y="75" class="pill-txt">Scikit-learn</text>
+  <rect x="566" y="59" width="88" height="24" rx="6" class="pill-gold-bg" />
+  <text x="610" y="75" class="pill-gold-txt">TensorFlow</text>
 
-  <rect x="696" y="59" width="88" height="24" rx="6" class="pill-bg" />
-  <text x="740" y="75" class="pill-txt">Matplotlib</text>
+  <rect x="662" y="59" width="102" height="24" rx="6" class="pill-bg" />
+  <text x="713" y="75" class="pill-txt">Scikit-learn</text>
 
   <line x1="28" y1="93" x2="872" y2="93" stroke="#22201D" stroke-width="1" />
 
@@ -111,9 +111,18 @@
 
   <line x1="28" y1="225" x2="872" y2="225" stroke="#22201D" stroke-width="1" />
 
-  <!-- ROW 5: DESAIN -->
-  <text x="28" y="251" class="cat">DESAIN</text>
+  <!-- ROW 5: DESAIN & MEDIA -->
+  <text x="28" y="251" class="cat">DESAIN &amp; MEDIA</text>
 
   <rect x="158" y="235" width="58" height="24" rx="6" class="pill-bg" />
   <text x="187" y="251" class="pill-txt">Figma</text>
+
+  <rect x="224" y="235" width="58" height="24" rx="6" class="pill-bg" />
+  <text x="253" y="251" class="pill-txt">Canva</text>
+
+  <rect x="290" y="235" width="114" height="24" rx="6" class="pill-bg" />
+  <text x="347" y="251" class="pill-txt">Adobe Premiere</text>
+
+  <rect x="412" y="235" width="64" height="24" rx="6" class="pill-bg" />
+  <text x="444" y="251" class="pill-txt">CapCut</text>
 </svg>
