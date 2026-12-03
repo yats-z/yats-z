@@ -1,24 +1,23 @@
-<div align="center">
-  <p>
-    <img src="./assets/hero-editorial.png" alt="Yats — Bidang Data & Python" width="100%" />
-  </p>
-  <p>
-    <img src="./assets/bento-overview.svg" alt="Tentang Yats dan Visualisasi Distribusi Data" width="100%" />
-  </p>
-  <p>
-    <img src="./assets/bento-craft.svg" alt="Python, Alur Kerja Data, dan Ritme Data" width="100%" />
-  </p>
-  <p>
-    <a href="https://github.com/yats-z">
-      <img src="./assets/footer-editorial.svg" alt="Yats — github.com/yats-z" width="100%" />
-    </a>
-  </p>
-</div>
+<p align="center">
+  <img src="./assets/header.svg" alt="Yats — Bidang Data & Python" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/bento.svg" alt="Fokus dan Alat Utama Yats" width="100%" />
+</p>
+
+---
+
+### Tentang
+
+Halo, saya **Yats**. Saat ini fokus mendalami dan mengerjakan hal-hal di **bidang data** dengan **Python** sebagai alat utama.
 
 <!--
-### Proyek Unggulan
+### Proyek
 
-| Proyek | Deskripsi | Alat |
-| :--- | :--- | :--- |
-| **[Nama Proyek 1](https://github.com/yats-z/nama-repo)** | Ringkasan singkat analisis dan wawasan utama yang ditemukan. | `Python` |
+- **[Nama Proyek](https://github.com/yats-z/nama-repo)** — Penjelasan singkat proyek dan hasil utamanya.
 -->
+
+---
+
+<sub>`Data` · `Python` · [github.com/yats-z](https://github.com/yats-z)</sub>
