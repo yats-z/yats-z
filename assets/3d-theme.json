@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-amber.svg",
+    "backgroundColor": "#141413",
+    "foregroundColor": "#E7E2D8",
+    "strongColor": "#F2C96B",
+    "weakColor": "#78716C",
+    "radarColor": "#D99B26",
+    "growingAnimation": true,
+    "contribColors": [
+      "#211F1C",
+      "#4A3716",
+      "#8C6318",
+      "#D99B26",
+      "#F2C96B"
+    ]
+  }
+]

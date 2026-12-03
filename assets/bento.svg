@@ -2,18 +2,32 @@
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .status-ping { transform-origin: 518px 29px; animation: ping 3.2s ease-out infinite; }
+    .amber-breathe { animation: breathe 4s ease-in-out infinite; }
+    .dot-new { animation: breathe 3s ease-in-out infinite; }
+    @keyframes ping {
+      0% { opacity: 0.75; transform: scale(1); }
+      70% { opacity: 0; transform: scale(2.4); }
+      100% { opacity: 0; transform: scale(2.4); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
   </style>
 
   <!-- Left Card: Role & Academic Focus -->
   <rect x="0.5" y="0.5" width="547" height="187" rx="12" fill="#181715" stroke="#2B2823" />
   <text x="28" y="33" class="mono" font-size="11" fill="#D99B26" letter-spacing="0.8">PERAN &amp; PENDIDIKAN</text>
+  <circle cx="518" cy="29" r="3" fill="none" stroke="#F2C96B" stroke-width="1" class="status-ping" />
+  <circle cx="518" cy="29" r="2.8" fill="#F2C96B" />
 
   <text x="28" y="68" class="sans" font-size="15.5" font-weight="600" fill="#F3EFE6">Asisten HPC (DGX) — Universitas Gunadarma</text>
   <text x="28" y="92" class="sans" font-size="13" fill="#9E988E">S1 Informatika (Angkatan 2024) · Fokus pada Data Science, Kecerdasan</text>
   <text x="28" y="112" class="sans" font-size="13" fill="#9E988E">Artifisial, dan Komputasi Big Data menggunakan Python.</text>
 
   <!-- Clean Hairline Tags -->
-  <rect x="28" y="140" width="84" height="24" rx="6" fill="#242019" stroke="#5A4520" />
+  <rect x="28" y="140" width="84" height="24" rx="6" fill="#242019" stroke="#6E5220" class="amber-breathe" />
   <text x="70" y="156" text-anchor="middle" class="mono" font-size="11" fill="#F2C96B">HPC / DGX</text>
 
   <rect x="120" y="140" width="102" height="24" rx="6" fill="#211F1C" stroke="#332F29" />
@@ -31,6 +45,7 @@
   <text x="872" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#78716C">Gunadarma</text>
   <line x1="592" y1="45" x2="872" y2="45" stroke="#26231F" stroke-width="1" />
 
+  <circle cx="596" cy="66" r="4.8" fill="#F2C96B" fill-opacity="0.16" class="dot-new" />
   <circle cx="596" cy="66" r="2.2" fill="#F2C96B" />
   <text x="608" y="70" class="sans" font-size="12.5" fill="#F3EFE6">Data Preparation using Python</text>
   <text x="872" y="70" text-anchor="end" class="mono" font-size="10.5" fill="#F2C96B">2026</text>

@@ -2,9 +2,28 @@
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .fit-line { stroke-dasharray: 340; stroke-dashoffset: 340; animation: drawFit 1.8s ease-out forwards; }
+    .fit-line { stroke-dasharray: 340; stroke-dashoffset: 340; animation: drawFit 2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .res { animation: resFade 4.8s ease-in-out infinite; }
+    .pt-1 { animation: ptPulse 4.2s ease-in-out 0s infinite; }
+    .pt-2 { animation: ptPulse 4.2s ease-in-out 0.9s infinite; }
+    .pt-3 { animation: ptPulse 4.2s ease-in-out 1.8s infinite; }
+    .pt-4 { animation: ptPulse 4.2s ease-in-out 2.7s infinite; }
+    .live-ring { transform-origin: 726px 40px; animation: livePing 3s ease-out infinite; }
     @keyframes drawFit {
       to { stroke-dashoffset: 0; }
+    }
+    @keyframes resFade {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes ptPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes livePing {
+      0% { opacity: 0.8; transform: scale(1); }
+      70% { opacity: 0; transform: scale(2.3); }
+      100% { opacity: 0; transform: scale(2.3); }
     }
   </style>
 
@@ -22,6 +41,8 @@
   <line x1="44" y1="178" x2="96" y2="178" stroke="#D99B26" stroke-width="1.5" />
 
   <!-- Right: Clean Mathematical Scatter + OLS Regression Diagram -->
+  <circle cx="726" cy="40" r="2.8" fill="none" stroke="#F2C96B" stroke-width="1" class="live-ring" />
+  <circle cx="726" cy="40" r="2.5" fill="#F2C96B" />
   <text x="856" y="44" text-anchor="end" class="mono" font-size="10.5" fill="#78716C">OLS  ·  y = β₀ + β₁x</text>
 
   <!-- Axes -->
@@ -36,25 +57,29 @@
   <line x1="780" y1="172" x2="780" y2="176" stroke="#3A3630" stroke-width="1" />
 
   <!-- Residual Dashed Lines -->
-  <line x1="604" y1="131" x2="604" y2="144" stroke="#6E5220" stroke-width="1" stroke-dasharray="2 2" />
-  <line x1="668" y1="141" x2="668" y2="124" stroke="#6E5220" stroke-width="1" stroke-dasharray="2 2" />
-  <line x1="734" y1="85" x2="734" y2="103" stroke="#6E5220" stroke-width="1" stroke-dasharray="2 2" />
-  <line x1="798" y1="101" x2="798" y2="83" stroke="#6E5220" stroke-width="1" stroke-dasharray="2 2" />
+  <line x1="604" y1="131" x2="604" y2="144" stroke="#8C6318" stroke-width="1" stroke-dasharray="2 2" class="res" />
+  <line x1="668" y1="141" x2="668" y2="124" stroke="#8C6318" stroke-width="1" stroke-dasharray="2 2" class="res" />
+  <line x1="734" y1="85" x2="734" y2="103" stroke="#8C6318" stroke-width="1" stroke-dasharray="2 2" class="res" />
+  <line x1="798" y1="101" x2="798" y2="83" stroke="#8C6318" stroke-width="1" stroke-dasharray="2 2" class="res" />
 
   <!-- Fitted OLS Regression Line -->
   <line x1="570" y1="155" x2="842" y2="69" stroke="#D99B26" stroke-width="1.8" stroke-linecap="round" class="fit-line" />
 
   <!-- Scatter Observations -->
   <circle cx="584" cy="157" r="3" fill="#78716C" />
-  <circle cx="604" cy="131" r="3.2" fill="#F2C96B" />
+  <circle cx="604" cy="131" r="6" fill="#F2C96B" fill-opacity="0.14" class="pt-1" />
+  <circle cx="604" cy="131" r="3.2" fill="#F2C96B" class="pt-1" />
   <circle cx="628" cy="145" r="3" fill="#78716C" />
   <circle cx="650" cy="123" r="3" fill="#A8A29E" />
-  <circle cx="668" cy="141" r="3.2" fill="#F2C96B" />
+  <circle cx="668" cy="141" r="6" fill="#F2C96B" fill-opacity="0.14" class="pt-2" />
+  <circle cx="668" cy="141" r="3.2" fill="#F2C96B" class="pt-2" />
   <circle cx="696" cy="111" r="3" fill="#A8A29E" />
   <circle cx="718" cy="115" r="3" fill="#78716C" />
-  <circle cx="734" cy="85" r="3.2" fill="#F2C96B" />
+  <circle cx="734" cy="85" r="6" fill="#F2C96B" fill-opacity="0.14" class="pt-3" />
+  <circle cx="734" cy="85" r="3.2" fill="#F2C96B" class="pt-3" />
   <circle cx="764" cy="99" r="3" fill="#A8A29E" />
-  <circle cx="798" cy="101" r="3.2" fill="#F2C96B" />
+  <circle cx="798" cy="101" r="6" fill="#F2C96B" fill-opacity="0.14" class="pt-4" />
+  <circle cx="798" cy="101" r="3.2" fill="#F2C96B" class="pt-4" />
   <circle cx="826" cy="71" r="3" fill="#A8A29E" />
 
   <!-- Axis Labels -->
